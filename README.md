@@ -1,4 +1,4 @@
-# HTML Analyzer
+# Analisador de HTML
 
 Programa em Java que recebe uma URL, faz o download do HTML da página, valida sua estrutura e retorna o texto que está na maior profundidade de tags.
 
@@ -26,5 +26,6 @@ Execute informando a URL:
 - ArrayList
 
 ## Observação
+
 
 Projeto com implementação simples, sem uso de bibliotecas externas para parsing de HTML.
